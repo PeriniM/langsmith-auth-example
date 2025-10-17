@@ -1,0 +1,6 @@
+langgraph
+# pip install --pre -U langchain-openai
+# pip install --pre -U langchain
+langchain-auth
+python-dotenv
+aiohttp
